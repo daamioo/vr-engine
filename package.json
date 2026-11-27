@@ -1,0 +1,10 @@
+{
+  "name": "vr-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared WebXR / Three.js engine for the Meta Quest games (ChemLab, Kocia Kawiarnia VR): world, input, physics, audio, particles",
+  "scripts": {
+    "check": "node tools/check-syntax.mjs src tools"
+  }
+}
